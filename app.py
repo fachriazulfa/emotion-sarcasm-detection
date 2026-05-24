@@ -9,6 +9,8 @@ import matplotlib.pyplot as plt
 from nltk.corpus import stopwords
 from Sastrawi.Stemmer.StemmerFactory import StemmerFactory
 
+nltk.download('stopwords')
+
 # =========================
 # PAGE CONFIG
 # =========================
