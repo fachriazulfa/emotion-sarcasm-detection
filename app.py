@@ -167,7 +167,11 @@ if st.button("Analisis Teks"):
         is_sarcasm = model_sarcasm.predict(vec_sarcasm)[0]
         prob_sarcasm = model_sarcasm.predict_proba(vec_sarcasm)[0]
 
-        if is_sarcasm == 1:
+        st.write("Prediction Sarkasme:", is_sarcasm)
+        st.write("Probabilitas:", prob_sarcasm)
+
+        # Threshold tuning sarcasm
+        if prob_sarcasm[1] > 0.35:
             # Jika Sarkas, Alur Selesai di sini
             result = "Sarcasm 🎭"
             confidence = prob_sarcasm[1] * 100
